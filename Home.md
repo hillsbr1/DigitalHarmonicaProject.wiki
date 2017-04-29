@@ -8,7 +8,7 @@ Welcome to the DigitalHarmonicaProject wiki!
 
 ### Format for instrument directory and sample files:
 
-# InstrumentName such as "4 Organ"
+\# InstrumentName such as "4 Organ"
 
 Fill the instrument directory with ".wav" samples that follow the naming convention for MIDI.
 
