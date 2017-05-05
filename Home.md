@@ -1,4 +1,5 @@
-Welcome to the DigitalHarmonicaProject wiki!
+Welcome to the DigitalHarmonicaProject wiki! Here the dhp team focuses on the coding aspect of the project. We utilized SamplerBox as a starting point for our dhp module. From there we added tunings, instruments, velocity sensitivity, and buttons to enable a user to play the digital harmonica comfortably!
+
 
 
 ## Set up
