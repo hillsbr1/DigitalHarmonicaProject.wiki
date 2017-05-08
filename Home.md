@@ -1,5 +1,7 @@
 Welcome to the DigitalHarmonicaProject wiki! 
 
+
+[[https://github.com/brianhillsley/DigitalHarmonicaProject/blob/master/IMG846650341.jpg]]
 Here the dhp team focuses on the coding aspect of the project. We utilized SamplerBox as a starting point for our dhp module. From there we added tunings, instruments, velocity sensitivity, and buttons to enable a user to play the digital harmonica comfortably!
 
 
