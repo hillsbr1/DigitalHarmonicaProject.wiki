@@ -21,4 +21,4 @@ Fill the instrument directory with ".wav" samples that follow the naming convent
 1. Get the digital harmonica repository on your raspi
 2. Navigate to the repository
 3. Run the following command: python setup.py
-2. Now, finally, run the command: python dhp.py
+4. Now, finally, run the command: python dhp.py
