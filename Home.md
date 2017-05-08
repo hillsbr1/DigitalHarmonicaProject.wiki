@@ -18,5 +18,7 @@ Here the dhp team focuses on the coding aspect of the project. We utilized Sampl
 Fill the instrument directory with ".wav" samples that follow the naming convention for MIDI.
 
 ## Running the digital harmonica software
-1. Navigate to the raspi directory
-2. python dhp.py
+1. Get the digital harmonica repository on your raspi
+2. Navigate to the repository
+3. Run the following command: python setup.py
+2. Now, finally, run the command: python dhp.py
